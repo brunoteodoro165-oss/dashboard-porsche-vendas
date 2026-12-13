@@ -4,6 +4,10 @@ Dashboard interativa em HTML (arquivo único, sem dependências externas) constr
 
 **Dashboard publicada:** https://brunoteodoro165-oss.github.io/dashboard-porsche-vendas/
 
+![Dashboard com filtro Família = 911 aplicado: 23 vendas e US$ 4.272.700 de receita](screenshot.png)
+
+*Print da dashboard publicada, com o filtro Família = 911 aplicado: 23 das 100 vendas, receita de US$ 4.272.700.*
+
 
 ## As perguntas de negócio
 
@@ -59,3 +63,4 @@ Abra o `index.html` em qualquer navegador — não precisa de servidor nem de in
 - `index.html` — a dashboard completa (dados embutidos, CSS e JavaScript no mesmo arquivo).
 - `dados-sanitizados.csv` — as 100 vendas após o tratamento, sem dados pessoais.
 - `README.md` — este arquivo.
+- `screenshot.png` — print da dashboard com filtro aplicado.
